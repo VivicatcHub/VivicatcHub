@@ -23,13 +23,30 @@
             </td> -->
             <td align="center">
                 <h2>Preferred language</h2>
+                <h3>Code</h3>
                 <p align="center">
                     <a href="https://skillicons.dev">
-                        <img src="https://skillicons.dev/icons?i=c,cpp,py,ruby" />
-                        <br />
-                        <img src="https://skillicons.dev/icons?i=html,css,js,ts" />
-                        <br />
+                        <img src="https://skillicons.dev/icons?i=c,cpp,cs" />
+                        </br>
+                        <img src="https://skillicons.dev/icons?i=py,ruby" />
+                    </a>
+                </p>
+                <h3>Web</h3>
+                <p align="center">
+                    <a href="https://skillicons.dev">
+                        <img src="https://skillicons.dev/icons?i=html,css" />
+                        </br>
+                        <img src="https://skillicons.dev/icons?i=js,ts" />
+                        </br>
+                        <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+                    </a>
+                </p>
+                <h3>Tools</h3>
+                <p align="center">
+                    <a href="https://skillicons.dev">
                         <img src="https://skillicons.dev/icons?i=md,bash" />
+                        </br>
+                        <img src="https://skillicons.dev/icons?i=windows,linux,arch" />
                     </a>
                 </p>
             </td>
