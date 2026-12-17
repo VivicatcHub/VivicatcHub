@@ -28,31 +28,31 @@
                 />
             </td> -->
             <td align="center">
-                <h2>Preferred language</h2>
+                <h2>Preferred languages</h2>
                 <h3>Code</h3>
                 <p align="center">
                     <a href="https://skillicons.dev">
-                        <img src="https://skillicons.dev/icons?i=c,cpp,cs" />
-                        </br>
-                        <img src="https://skillicons.dev/icons?i=py,ruby" />
+                        <img src="https://skillicons.dev/icons?i=c,cpp,cs" alt="C, C++, C#" />
+                        <br />
+                        <img src="https://skillicons.dev/icons?i=py,ruby" alt="Python, Ruby" />
                     </a>
                 </p>
                 <h3>Web</h3>
                 <p align="center">
                     <a href="https://skillicons.dev">
-                        <img src="https://skillicons.dev/icons?i=html,css" />
-                        </br>
-                        <img src="https://skillicons.dev/icons?i=js,ts" />
-                        </br>
-                        <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+                        <img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS" />
+                        <br />
+                        <img src="https://skillicons.dev/icons?i=js,ts" alt="JavaScript, TypeScript" />
+                        <br />
+                        <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite, Tailwind CSS" />
                     </a>
                 </p>
                 <h3>Tools</h3>
                 <p align="center">
                     <a href="https://skillicons.dev">
-                        <img src="https://skillicons.dev/icons?i=md,bash" />
-                        </br>
-                        <img src="https://skillicons.dev/icons?i=windows,linux,arch" />
+                        <img src="https://skillicons.dev/icons?i=md,bash" alt="Markdown, Bash" />
+                        <br />
+                        <img src="https://skillicons.dev/icons?i=windows,linux,arch" alt="Windows, Linux, Arch Linux" />
                     </a>
                 </p>
             </td>
@@ -65,7 +65,7 @@
 ////////////////////////////////////////////////////////////
 /// \brief Display Vivicaty's IQ
 ///
-/// \param iq Vivicat'ys IQ
+/// \param iq Vivicaty's IQ
 ////////////////////////////////////////////////////////////
 void about_me(int iq)
 {
