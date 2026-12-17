@@ -16,17 +16,11 @@
 <div align="center">
     <table>
         <tr>
-            <!-- <td>
-                <img
-                    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VivicatcHub&layout=compact&theme=transparent&text_color=cdd6f4&hide_border=true&icon_color=cba6f7&title_color=94e2d5&langs_count=8"
-                    alt="Most Used Languages"
-                />
+            <td>
+                <img src="./profile/top-langs.svg" alt="Most Used Languages" />
                 <br />
-                <img
-                src="https://github-readme-stats.vercel.app/api?username=VivicatcHub&show_icons=true&theme=transparent&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5&hide_border=true&rank_icon=percentile"
-                alt="Stats"
-                />
-            </td> -->
+                <img src="./profile/stats.svg" alt="GitHub Stats" />
+            </td>
             <td align="center">
                 <h2>Preferred languages</h2>
                 <h3>Code</h3>
