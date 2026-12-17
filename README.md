@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-    <a href="https://portfolio.fdh.lol/pro">
+    <a href="https://portfolio.fdh.lol">
         <img src="https://img.shields.io/badge/Portfolio-portfolio.fdh.lol-f75c7e?style=for-the-badge" alt="Portfolio" />
     </a>
 </p>
